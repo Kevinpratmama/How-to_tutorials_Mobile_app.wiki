@@ -6,3 +6,5 @@
 6. The How-to tutorials app might pop up. 
 7. If Google asks you to scan the app for viruses, click scan now (if you want to)
 8. The app is ready!
+
+Or watch this video: https://youtu.be/4O6FwC11RK0
