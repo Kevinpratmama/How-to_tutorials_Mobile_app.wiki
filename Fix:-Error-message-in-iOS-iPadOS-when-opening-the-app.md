@@ -1,3 +1,4 @@
+![Instructions](https://drive.google.com/file/d/13WgR6FVe85yMZis7UaZr08Au2SrmPfAA/view?usp=sharing)
 Hi guys,
 There's an error message when you open it in iOS/iPadOS.
 
@@ -15,3 +16,4 @@ To fix it:
 
 6. Now you should be able to open the app.
 
+![Instructions](https://drive.google.com/file/d/13WgR6FVe85yMZis7UaZr08Au2SrmPfAA/view?usp=sharing)
